@@ -1,0 +1,24 @@
+# Arduino IDE generated files
+*.hex
+*.elf
+*.bin
+build/
+*.cache
+*.compilecache
+
+# Arduino IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
